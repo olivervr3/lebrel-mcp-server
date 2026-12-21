@@ -1,8 +1,14 @@
 # Lebrel MCP server
 
+[![Lebrel MCP server on Glama](https://glama.ai/mcp/servers/olivervr3/lebrel-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/olivervr3/lebrel-mcp-server)
+
 An MCP server for the [Lebrel API](https://lebrel.ai/docs). It lets an MCP client (Claude Desktop, Claude Code, Cursor, VS Code and others) list Lebrel's models, chat with them, generate images and generate videos.
 
 This server sends requests to Lebrel's API with your API key and nothing else. It runs on your machine over stdio, keeps no state, and contacts no other service.
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/olivervr3/lebrel-mcp-server). There you can browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
 
 ## Requirements
 
