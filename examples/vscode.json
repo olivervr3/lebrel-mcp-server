@@ -1,0 +1,20 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "lebrel-api-key",
+      "description": "Lebrel API key",
+      "password": true
+    }
+  ],
+  "servers": {
+    "lebrel": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@lebrel/mcp-server"],
+      "env": {
+        "LEBREL_API_KEY": "${input:lebrel-api-key}"
+      }
+    }
+  }
+}

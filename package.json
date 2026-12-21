@@ -1,0 +1,66 @@
+{
+  "name": "@lebrel/mcp-server",
+  "version": "0.1.0",
+  "mcpName": "ai.lebrel/mcp-server",
+  "description": "MCP server for the Lebrel API: list models, chat, generate images and generate videos with your own API key.",
+  "license": "MIT",
+  "author": "Lebrel",
+  "homepage": "https://lebrel.ai/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olivervr3/lebrel-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/olivervr3/lebrel-mcp-server/issues"
+  },
+  "type": "module",
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "bin": {
+    "lebrel-mcp-server": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "build": "npm run clean && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "npm run typecheck",
+    "test": "tsx --test test/*.test.ts",
+    "test:stdio": "npm run build && node scripts/stdio-smoke.mjs",
+    "validate:server-json": "node scripts/validate-server-json.mjs",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run lint && npm test && npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "lebrel",
+    "llm",
+    "chat",
+    "image-generation",
+    "video-generation",
+    "claude",
+    "cursor"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "tsx": "^4.20.0",
+    "typescript": "^5.7.2"
+  }
+}

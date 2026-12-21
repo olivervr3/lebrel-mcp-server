@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lebrel": {
+      "command": "npx",
+      "args": ["-y", "@lebrel/mcp-server"],
+      "env": {
+        "LEBREL_API_KEY": "${LEBREL_API_KEY}"
+      }
+    }
+  }
+}

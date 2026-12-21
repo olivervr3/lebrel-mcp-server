@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.lebrel/mcp-server",
+  "title": "Lebrel",
+  "description": "Chat, image and video generation with the Lebrel API, using your own API key.",
+  "websiteUrl": "https://lebrel.ai/docs",
+  "repository": {
+    "url": "https://github.com/olivervr3/lebrel-mcp-server",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@lebrel/mcp-server",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "LEBREL_API_KEY",
+          "description": "Lebrel API key from your dashboard at lebrel.ai. Not needed for list_models.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "LEBREL_BASE_URL",
+          "description": "Optional base URL for models, chat and images. Default: https://attested.lebrel.ai/v1",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        },
+        {
+          "name": "LEBREL_VIDEO_BASE_URL",
+          "description": "Optional base URL for video. Default: https://api.lebrel.ai/v1",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
