@@ -1,5 +1,5 @@
 {
-  "name": "@lebrel/mcp-server",
+  "name": "@oliver_at_lebrel/mcp-server",
   "version": "0.1.0",
   "mcpName": "ai.lebrel/mcp-server",
   "description": "MCP server for the Lebrel API: list models, chat, generate images and generate videos with your own API key.",

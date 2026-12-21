@@ -8,7 +8,7 @@ const HELP = `lebrel-mcp-server ${VERSION}
 
 MCP server for the Lebrel API, over stdio. Start it from an MCP client:
 
-  npx -y @lebrel/mcp-server
+  npx -y @oliver_at_lebrel/mcp-server
 
 Environment:
   LEBREL_API_KEY         API key from your Lebrel dashboard (needed for everything but list_models)

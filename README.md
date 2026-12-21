@@ -16,7 +16,7 @@ Chat, images and videos are paid from your Lebrel account. Prices are on the [pr
 The server is started by your MCP client with:
 
 ```
-npx -y @lebrel/mcp-server
+npx -y @oliver_at_lebrel/mcp-server
 ```
 
 ### Claude Desktop
@@ -28,7 +28,7 @@ Open Settings, Developer, Edit Config, and add the server to `claude_desktop_con
   "mcpServers": {
     "lebrel": {
       "command": "npx",
-      "args": ["-y", "@lebrel/mcp-server"],
+      "args": ["-y", "@oliver_at_lebrel/mcp-server"],
       "env": {
         "LEBREL_API_KEY": "YOUR_LEBREL_API_KEY"
       }
@@ -42,7 +42,7 @@ Restart Claude Desktop afterwards.
 ### Claude Code
 
 ```
-claude mcp add --transport stdio --env LEBREL_API_KEY=YOUR_LEBREL_API_KEY lebrel -- npx -y @lebrel/mcp-server
+claude mcp add --transport stdio --env LEBREL_API_KEY=YOUR_LEBREL_API_KEY lebrel -- npx -y @oliver_at_lebrel/mcp-server
 ```
 
 Or share it with a project through a `.mcp.json` file at the project root. This one reads the key from your shell, so the key is not written to the file:
@@ -52,7 +52,7 @@ Or share it with a project through a `.mcp.json` file at the project root. This 
   "mcpServers": {
     "lebrel": {
       "command": "npx",
-      "args": ["-y", "@lebrel/mcp-server"],
+      "args": ["-y", "@oliver_at_lebrel/mcp-server"],
       "env": {
         "LEBREL_API_KEY": "${LEBREL_API_KEY}"
       }
@@ -70,7 +70,7 @@ Add the server to `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one
   "mcpServers": {
     "lebrel": {
       "command": "npx",
-      "args": ["-y", "@lebrel/mcp-server"],
+      "args": ["-y", "@oliver_at_lebrel/mcp-server"],
       "env": {
         "LEBREL_API_KEY": "YOUR_LEBREL_API_KEY"
       }
@@ -97,7 +97,7 @@ Add the server to `.vscode/mcp.json`. VS Code asks for the key once and stores i
     "lebrel": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@lebrel/mcp-server"],
+      "args": ["-y", "@oliver_at_lebrel/mcp-server"],
       "env": {
         "LEBREL_API_KEY": "${input:lebrel-api-key}"
       }
@@ -106,7 +106,7 @@ Add the server to `.vscode/mcp.json`. VS Code asks for the key once and stores i
 }
 ```
 
-On Windows, if a client cannot start `npx` directly, use `"command": "cmd"` with `"args": ["/c", "npx", "-y", "@lebrel/mcp-server"]`.
+On Windows, if a client cannot start `npx` directly, use `"command": "cmd"` with `"args": ["/c", "npx", "-y", "@oliver_at_lebrel/mcp-server"]`.
 
 The same snippets are in the [`examples`](./examples) folder.
 

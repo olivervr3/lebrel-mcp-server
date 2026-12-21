@@ -2,7 +2,7 @@
   "mcpServers": {
     "lebrel": {
       "command": "npx",
-      "args": ["-y", "@lebrel/mcp-server"],
+      "args": ["-y", "@oliver_at_lebrel/mcp-server"],
       "env": {
         "LEBREL_API_KEY": "YOUR_LEBREL_API_KEY"
       }
